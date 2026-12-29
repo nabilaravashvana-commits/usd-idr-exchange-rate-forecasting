@@ -1,11 +1,10 @@
 # USD/IDR Exchange Rate Forecasting
 
-*An Academic Machine Learning Project | Data Science – Universitas Negeri Surabaya*
+An Academic Machine Learning Project | Data Science – Universitas Negeri Surabaya
 
-## Overview
+## Project Overview
 
-This project compares Random Forest and Neural Network models for predicting the Indonesian Rupiah (IDR) exchange rate against the US Dollar (USD) using domestic and global economic indicators.
-
+This project compares Random Forest and Neural Network (NN) methods to forecast the USD/IDR exchange rate using domestic and global economic indicators.
 The study explores historical exchange rate patterns, macroeconomic variables, and time-series features to evaluate model performance across different forecasting horizons.
 
 ## Project Objectives
